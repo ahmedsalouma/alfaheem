@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" font-family="'Segoe UI', Tahoma, Arial, sans-serif">
+<rect width="1000" height="640" fill="#f7faff"/>
+<ellipse cx="500" cy="330" rx="480" ry="300" fill="#ffedd5" stroke="#ea7614" stroke-width="4"/>
+<ellipse cx="560" cy="360" rx="360" ry="240" fill="#dbeafe" stroke="#2563eb" stroke-width="4"/>
+<ellipse cx="620" cy="390" rx="240" ry="170" fill="#dcfce7" stroke="#169650" stroke-width="4"/>
+<ellipse cx="670" cy="425" rx="130" ry="95" fill="#fef9c3" stroke="#a16207" stroke-width="4"/>
+<text x="500" y="72" font-size="26" fill="#ea7614" font-weight="700" text-anchor="middle" >Rational numbers</text>
+<text x="500" y="100" font-size="24" fill="#ea7614" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar">الأعداد النسبية</text>
+<text x="560" y="160" font-size="26" fill="#2563eb" font-weight="700" text-anchor="middle" >Integers</text>
+<text x="560" y="188" font-size="24" fill="#2563eb" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar">الأعداد الصحيحة</text>
+<text x="620" y="258" font-size="24" fill="#169650" font-weight="700" text-anchor="middle" >Natural numbers</text>
+<text x="620" y="285" font-size="22" fill="#169650" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar">الأعداد الطبيعية</text>
+<text x="670" y="382" font-size="21" fill="#a16207" font-weight="700" text-anchor="middle" >Counting numbers</text>
+<text x="670" y="407" font-size="21" fill="#a16207" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar">أعداد العد</text>
+<text x="670" y="462" font-size="30" fill="#162d5a" font-weight="700" text-anchor="middle" >1     5     23</text>
+<text x="462" y="430" font-size="34" fill="#162d5a" font-weight="700" text-anchor="middle" >0</text>
+<text x="270" y="300" font-size="32" fill="#162d5a" font-weight="700" text-anchor="middle" >−4</text>
+<text x="320" y="410" font-size="32" fill="#162d5a" font-weight="700" text-anchor="middle" >−12</text>
+<text x="330" y="245" font-size="32" fill="#162d5a" font-weight="700" text-anchor="middle" >−1</text>
+<text x="110" y="260" font-size="30" fill="#162d5a" font-weight="700" text-anchor="middle" >3/4</text>
+<text x="105" y="340" font-size="30" fill="#162d5a" font-weight="700" text-anchor="middle" >−0.5</text>
+<text x="115" y="420" font-size="30" fill="#162d5a" font-weight="700" text-anchor="middle" >2.7</text>
+<text x="790" y="150" font-size="30" fill="#162d5a" font-weight="700" text-anchor="middle" >−7/3</text>
+</svg>

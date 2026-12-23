@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 510" width="1000" height="510" font-family="'Segoe UI', Tahoma, Arial, sans-serif">
+<rect width="1000" height="510" fill="#f7faff"/>
+<text x="500" y="48" font-size="30" fill="#162d5a" font-weight="700" text-anchor="middle" >5 terms</text>
+<text x="500" y="82" font-size="26" fill="#162d5a" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar">5 حدود</text>
+<rect x="70" y="200" width="130" height="90" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="4"/>
+<text x="135.0" y="262" font-size="50" fill="#2563eb" font-weight="700" text-anchor="middle" >3x</text>
+<rect x="280" y="200" width="120" height="90" rx="16" fill="#ffedd5" stroke="#ea7614" stroke-width="4"/>
+<text x="340.0" y="262" font-size="50" fill="#ea7614" font-weight="700" text-anchor="middle" >5</text>
+<rect x="450" y="200" width="130" height="90" rx="16" fill="#ede9fe" stroke="#7c3aed" stroke-width="4"/>
+<text x="515.0" y="262" font-size="50" fill="#7c3aed" font-weight="700" text-anchor="middle" >2y</text>
+<rect x="630" y="200" width="120" height="90" rx="16" fill="#dbeafe" stroke="#2563eb" stroke-width="4"/>
+<text x="690.0" y="262" font-size="50" fill="#2563eb" font-weight="700" text-anchor="middle" >x</text>
+<rect x="800" y="200" width="120" height="90" rx="16" fill="#ffedd5" stroke="#ea7614" stroke-width="4"/>
+<text x="860.0" y="262" font-size="50" fill="#ea7614" font-weight="700" text-anchor="middle" >8</text>
+<text x="240" y="262" font-size="50" fill="#162d5a" font-weight="700" text-anchor="middle" >+</text>
+<text x="425" y="262" font-size="50" fill="#162d5a" font-weight="700" text-anchor="middle" >−</text>
+<text x="605" y="262" font-size="50" fill="#162d5a" font-weight="700" text-anchor="middle" >+</text>
+<text x="775" y="262" font-size="50" fill="#162d5a" font-weight="700" text-anchor="middle" >+</text>
+<path d="M135,196 Q412,120 690,196" fill="none" stroke="#2563eb" stroke-width="4" stroke-dasharray="10 7"/>
+<text x="412" y="112" font-size="24" fill="#2563eb" font-weight="700" text-anchor="middle" >like terms</text>
+<text x="412" y="138" font-size="22" fill="#2563eb" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar">حدود متشابهة</text>
+<text x="135" y="322" font-size="19" fill="#2563eb" font-weight="700" text-anchor="middle" >coefficient 3</text>
+<text x="135" y="346" font-size="18" fill="#2563eb" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar">المعامل 3</text>
+<text x="340" y="322" font-size="19" fill="#ea7614" font-weight="700" text-anchor="middle" >constant</text>
+<text x="340" y="346" font-size="18" fill="#ea7614" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar">حد ثابت</text>
+<text x="515" y="322" font-size="19" fill="#7c3aed" font-weight="700" text-anchor="middle" >coefficient −2</text>
+<text x="515" y="346" font-size="18" fill="#7c3aed" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar">المعامل ⁦−2⁩</text>
+<text x="690" y="322" font-size="19" fill="#2563eb" font-weight="700" text-anchor="middle" >coefficient 1</text>
+<text x="690" y="346" font-size="18" fill="#2563eb" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar">المعامل 1</text>
+<text x="860" y="322" font-size="19" fill="#ea7614" font-weight="700" text-anchor="middle" >constant</text>
+<text x="860" y="346" font-size="18" fill="#ea7614" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar">حد ثابت</text>
+<path d="M340,362 Q600,500 860,362" fill="none" stroke="#ea7614" stroke-width="4" stroke-dasharray="10 7"/>
+<text x="600" y="455" font-size="22" fill="#ea7614" font-weight="700" text-anchor="middle" >like terms (numbers)</text>
+<text x="600" y="482" font-size="20" fill="#ea7614" font-weight="700" text-anchor="middle" direction="rtl" xml:lang="ar">حدود متشابهة (أعداد)</text>
+</svg>

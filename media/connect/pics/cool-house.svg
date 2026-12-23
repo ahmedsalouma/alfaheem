@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <pattern id="brick" width="40" height="20" patternUnits="userSpaceOnUse">
+      <rect width="40" height="20" fill="#b98a55"/>
+      <path d="M0 0H40M0 10H40M20 0V10M0 10V20M40 10V20" stroke="#9c6f3f" stroke-width="2" fill="none"/>
+    </pattern>
+    <marker id="ab" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2f7fd1"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d9472b"/></marker>
+  </defs>
+  <rect width="800" height="500" fill="#e6f3fb"/>
+  <circle cx="110" cy="70" r="38" fill="#ffd34d"/>
+  <rect y="440" width="800" height="60" fill="#e8c98f"/>
+  <!-- house body -->
+  <rect x="60" y="200" width="680" height="240" fill="#d9b27c"/>
+  <!-- thick walls (left and right), shown in section with bricks -->
+  <rect x="60" y="200" width="100" height="240" fill="url(#brick)"/>
+  <rect x="640" y="200" width="100" height="240" fill="url(#brick)"/>
+  <!-- courtyard: open to the sky -->
+  <rect x="300" y="300" width="200" height="140" fill="#f4e3c2"/>
+  <rect x="380" y="410" width="40" height="30" fill="#8a6a46"/>
+  <ellipse cx="400" cy="416" rx="34" ry="8" fill="#5aa7e0"/>
+  <path d="M340 440V380" stroke="#6b4f2a" stroke-width="6"/>
+  <circle cx="340" cy="365" r="24" fill="#4caf50"/>
+  <path d="M465 440V390" stroke="#6b4f2a" stroke-width="5"/>
+  <circle cx="465" cy="378" r="18" fill="#66bb6a"/>
+  <!-- dome -->
+  <path d="M270 200A130 100 0 0 1 530 200Z" fill="#cfa36c" stroke="#9c6f3f" stroke-width="4"/>
+  <!-- small windows -->
+  <rect x="230" y="265" width="36" height="34" rx="16" fill="#5b4a3a"/>
+  <rect x="534" y="265" width="36" height="34" rx="16" fill="#5b4a3a"/>
+  <!-- windcatcher -->
+  <rect x="620" y="60" width="72" height="140" fill="#cfa36c" stroke="#9c6f3f" stroke-width="4"/>
+  <rect x="632" y="72" width="48" height="40" fill="#5b4a3a"/>
+  <!-- cool wind in, down the windcatcher -->
+  <path d="M770 92H700" stroke="#2f7fd1" stroke-width="6" fill="none" marker-end="url(#ab)"/>
+  <path d="M656 130V250Q656 290 610 300" stroke="#2f7fd1" stroke-width="6" fill="none" stroke-dasharray="12 8" marker-end="url(#ab)"/>
+  <!-- hot air up into the dome -->
+  <path d="M400 290V150" stroke="#d9472b" stroke-width="6" fill="none" stroke-dasharray="12 8" marker-end="url(#ar)"/>
+  <!-- strong sun rays hit the thick wall -->
+  <path d="M150 105L190 180M180 95L230 170" stroke="#f2a900" stroke-width="5"/>
+</svg>
